@@ -1,0 +1,7 @@
+/tools/formetofy/index /tools/formetofy/index.html 200
+/tools/formetofy/practice /tools/formetofy/index.html 200
+/tools/formetofy/practice/:chapter /tools/formetofy/index.html 200
+/tools/formetofy/formulas /tools/formetofy/index.html 200
+/tools/formetofy/formulas/:chapter /tools/formetofy/index.html 200
+/tools/formetofy/creator /tools/formetofy/index.html 200
+/tools/formetofy/progress /tools/formetofy/index.html 200
